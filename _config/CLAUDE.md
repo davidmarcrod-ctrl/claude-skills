@@ -115,7 +115,7 @@ Metal = 1814) y velocidad de los discos con `dd`. No edites las preferencias con
 ## Herramientas revisadas y aparcadas (sugerir solo si encajan)
 
 - **Graphify** (`github.com/Graphify-Labs/graphify`, revisado el 30/11/2026): convierte un proyecto de código en un
-  mapa consultable de relaciones (local, sin telemetría). Descartado de forma permanente: los proyectos de David son
+  mapa consultable de relaciones (local, sin telemetría). No se instala: los proyectos de David son
   pequeños y sus hooks interceptan las lecturas en todas las sesiones. **Sugerirlo** si toca entender un proyecto de
   código grande y ajeno (p. ej. un WordPress o un repositorio heredado de otro desarrollador): usarlo una sola vez, sin
   instalar sus hooks (generar el mapa y abrir `graph.html`).
