@@ -111,3 +111,13 @@ Metal = 1814) y velocidad de los discos con `dd`. No edites las preferencias con
 - `sync-claude` (en `~/.local/bin`) baja/sube los cuatro repos (skills, ae-mcp, blender-mcp, premiere-mcp); los hooks
   lo ejecutan solos al abrir y cerrar sesión. Si a un Mac le falta un MCP, lo clona, compila, registra e instala el
   add-on de Blender o el panel de Premiere (luego hay que reiniciar Premiere).
+
+## Herramientas revisadas y aparcadas (sugerir solo si encajan)
+
+- **Graphify** (`github.com/Graphify-Labs/graphify`, revisado el 30/11/2026): convierte un proyecto de código en un
+  mapa consultable de relaciones (local, sin telemetría). Descartado de forma permanente: los proyectos de David son
+  pequeños y sus hooks interceptan las lecturas en todas las sesiones. **Sugerirlo** si toca entender un proyecto de
+  código grande y ajeno (p. ej. un WordPress o un repositorio heredado de otro desarrollador): usarlo una sola vez, sin
+  instalar sus hooks (generar el mapa y abrir `graph.html`).
+- **ECC** (`github.com/affaan-m/ECC`, 30/11/2026): no se instala el paquete; solo se copiaron `browser-qa` y
+  `short-video-distribution` a este repo de skills.
