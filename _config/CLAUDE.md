@@ -69,7 +69,7 @@ Metal = 1814) y velocidad de los discos con `dd`. No edites las preferencias con
   GPU Metal 4 (60 núcleos), MFR activado, auto-save cada 20 min, permiso de scripts para archivos/red activado.
   Caché de disco en la ruta por defecto (`~/Library/Caches/Adobe/After Effects/27.0`, SSD interno, ~6 GB/s
   de escritura). JARL RED aquí va por USB a ~960 MB/s de escritura. RAM reservada para otras apps: 24 GB
-  (AE usa 72). Pendiente: comprobar `gpuAccelType` con un proyecto abierto. Este Mac queda bien.
+  (AE usa 72). `gpuAccelType` comprobado el 01/12/2026: Metal (1814). Este Mac queda bien.
 
 ## Rutina Blender → After Effects (todos los proyectos)
 
