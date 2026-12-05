@@ -38,6 +38,9 @@ Por tanto, cuando trabajes en una carpeta de proyecto que tenga `CLAUDE.md`:
 
 - Carpetas numeradas **sin guion**: solo número y nombre (`00 AFTER`, `01 BRUTOS`…), no `00 - AFTER`.
   Salvo que haga falta otra cosa. Los proyectos anteriores conservan sus nombres.
+- **Carpeta de Blender y EXPORTS al final (desde el 05/12/2026):** la estructura incluye siempre `11 BLENDER`
+  (`.blend` y cachés; los renders de Blender van a `08 RENDERS`) y `12 EXPORTS`. `EXPORTS` es **siempre la última**:
+  cualquier carpeta nueva va antes y `EXPORTS` se renumera. Los proyectos anteriores conservan `11 EXPORTS`.
 - **Carpetas bajo demanda (desde el 23/11/2026):** no crear toda la estructura de golpe. Cada carpeta se crea
   cuando llega material para poblarla, para no tener carpetas vacías (la numeración estándar se mantiene).
 

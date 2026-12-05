@@ -22,7 +22,10 @@ Si `/Volumes/JARL RED` no está montado, para y pide que se conecte el disco.
    (normalmente `00 AFTER` y `07 SCRIPTS`, más las del material recibido). Los nombres y números son fijos
    aunque falten carpetas intermedias: `00 AFTER`, `01 BRUTOS`, `02 AI & PSD` (subcarpetas `AI` y `PSD`, también
    bajo demanda), `03 IA`, `04 FOTOS Y TEXTURAS`, `05 VIDEOS`, `06 GRAFISMOS`, `07 SCRIPTS`, `08 RENDERS`,
-   `09 REFES & INSP`, `10 PDFS & DOCS`, `11 EXPORTS`. Ojo: `02 AI & PSD/AI` es Illustrator; `03 IA` es inteligencia artificial.
+   `09 REFES & INSP`, `10 PDFS & DOCS`, `11 BLENDER`, `12 EXPORTS`. Ojo: `02 AI & PSD/AI` es Illustrator; `03 IA` es inteligencia artificial.
+   **`EXPORTS` es siempre la última** de la lista: si algún día se añade otra carpeta, va antes y `EXPORTS` se renumera.
+   `11 BLENDER` (desde el 05/12/2026) guarda los `.blend` y sus cachés; los renders de Blender van a `08 RENDERS`.
+   Los proyectos anteriores al 05/12/2026 tienen `11 EXPORTS` (sin carpeta de Blender) y la conservan.
    Coloca el material recibido donde toque (AI/PSD en `02`, fuentes y logos en `06 GRAFISMOS`, metraje de cámara en `01 BRUTOS`,
    otros vídeos —stock, material de apoyo, vídeos de campaña— en `05 VIDEOS`).
    Esta estructura rige desde el 03/11/2026: carpetas **sin guion**, solo número y nombre (del 13/10 al 02/11, con guion: `01 - BRUTOS`…; la del 08/10, además, sin `05 - VIDEOS`). Los proyectos anteriores conservan la suya (no migrarlos sin que se pida).

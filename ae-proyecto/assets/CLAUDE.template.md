@@ -34,7 +34,8 @@ Las carpetas se crean **cuando llega material** para ellas (no hay carpetas vac�
 | `08 RENDERS` | Renders de trabajo e intermedios (previos, precomps renderizadas) |
 | `09 REFES & INSP` | Referencias visuales |
 | `10 PDFS & DOCS` | PDFs y documentos: storyboard, guion, brief, dirección de arte, presentaciones |
-| `11 EXPORTS` | Entregables finales que se envían al cliente |
+| `11 BLENDER` | Escenas `.blend` y cachés de Blender (sus renders van a `08 RENDERS`) |
+| `12 EXPORTS` | Entregables finales que se envían al cliente (siempre la última carpeta) |
 
 ## Organización del panel de proyecto en AE
 
