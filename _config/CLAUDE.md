@@ -124,3 +124,14 @@ Metal = 1814) y velocidad de los discos con `dd`. No edites las preferencias con
   instalar sus hooks (generar el mapa y abrir `graph.html`).
 - **ECC** (`github.com/affaan-m/ECC`, 30/11/2026): no se instala el paquete; solo se copiaron `browser-qa` y
   `short-video-distribution` a este repo de skills.
+
+## Pendientes generales
+
+- **Reorganizar `~/code`** (aparcado el 08/12/2026, sin fecha). Revisado qué depende de las rutas actuales:
+  los 3 MCP (`~/.claude.json`, config de Claude Desktop, `sync-claude`, enlaces del add-on de Blender y del panel
+  de Premiere, skills y este archivo), `corridorkey-ae` (enlace en `~/Library/Application Support/CorridorKeyAE/` y
+  ruta `~/code/corridorkey-ae` dentro del panel) y `ae-versions` (enlace del panel CEP). `Relight/plugin/build.sh`
+  usa el SDK de `FilmGrain`. Los plugins Jarl y `Horas.app` son copias y no se ven afectados. El historial de Claude
+  va por ruta (`~/.claude/projects`). Plan: acordar estructura, mover una carpeta cada vez actualizando referencias,
+  dejar un enlace simbólico en la ruta vieja, probar, y repetir en el otro Mac (o adaptar `sync-claude`).
+  Opción tranquila: dejar los MCP donde están.
