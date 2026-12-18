@@ -74,6 +74,10 @@ Metal = 1814) y velocidad de los discos con `dd`. No edites las preferencias con
   Caché de disco en la ruta por defecto (`~/Library/Caches/Adobe/After Effects/27.0`, SSD interno, ~6 GB/s
   de escritura). JARL RED aquí va por USB a ~960 MB/s de escritura. RAM reservada para otras apps: 24 GB
   (AE usa 72). `gpuAccelType` comprobado el 01/12/2026: Metal (1814). Este Mac queda bien.
+  **18/12/2026:** AE actualizado a 27.0.1 (comparte la carpeta de preferencias `27.0`, nada que migrar). Revisado: caché
+  de disco activada (`~/Library/Caches`, 500 GB máx.), MFR activado (10 % CPU reservado), auto-save cada 20 min (5 versiones),
+  aceleración por hardware activada, Metal (1814), plugins Jarl (FilmGrain, Relight, CorridorKey AE), Deep Glow 1 y 2, panel
+  CorridorKey AE y MCP de AE funcionando.
 
 ## Rutina Blender → After Effects (todos los proyectos)
 
