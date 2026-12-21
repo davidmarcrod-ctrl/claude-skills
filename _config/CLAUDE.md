@@ -115,6 +115,7 @@ Metal = 1814) y velocidad de los discos con `dd`. No edites las preferencias con
   Ojo: el `.jsx` debe ser ES3 (sin palabras reservadas como nombre de campo, sin sintaxis moderna).
 - **Xcode 27.2** instalado en los dos Mac (10/11/2026), activo con `xcode-select`. Necesario desde macOS 27 para
   compilar SwiftUI (`@State` es una macro cuyo complemento solo trae Xcode).
+- **Firma electrónica (trámites):** certificado FNMT de David en el llavero del MacBook Pro (válido hasta el 15/06/2027; copias `.p12` en JARL RED › `1. DAVID RODRIGUEZ`). AutoFirma 1.9.2 instalada en el MacBook Pro (21/12/2026); en el Mac Studio, sin comprobar. Cl@ve Firma (nube) no le funciona: falta identificación presencial en Cl@ve.
 - Skills: `~/.claude/skills` (repo `davidmarcrod-ctrl/claude-skills`).
 - `sync-claude` (en `~/.local/bin`) baja/sube los cuatro repos (skills, ae-mcp, blender-mcp, premiere-mcp); los hooks
   lo ejecutan solos al abrir y cerrar sesión. Si a un Mac le falta un MCP, lo clona, compila, registra e instala el
